@@ -1,0 +1,325 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#26d0ce"/><stop offset="1" stop-color="#3b8fa0"/></linearGradient></defs>
+  <symbol id="shield" viewBox="0 0 100 120"><path d="M50 4 92 20v38c0 28-22 48-42 58C30 106 8 86 8 58V20z" fill="url(#tg)"/><path d="m30 60 15 16 27-34" fill="none" stroke="#013a4d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="lock" viewBox="0 0 100 120"><path d="M32 52V36a18 18 0 0 1 36 0v16" fill="none" stroke="#7fb8c4" stroke-width="10"/><rect x="18" y="50" width="64" height="58" rx="10" fill="url(#tg)"/><circle cx="50" cy="74" r="7" fill="#013a4d"/><rect x="47" y="76" width="6" height="18" rx="3" fill="#013a4d"/></symbol>
+  <symbol id="cctv" viewBox="0 0 100 60"><rect x="10" y="14" width="64" height="26" rx="6" fill="#e8f0f2"/><circle cx="74" cy="27" r="13" fill="#9fb4ba"/><circle cx="74" cy="27" r="6" fill="#013a4d"/><path d="M30 40v10h-18" stroke="#9fb4ba" stroke-width="6" fill="none"/></symbol>
+  <symbol id="face" viewBox="0 0 200 240"><g fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"><path d="M60 20h80l22 38v92l-62 78-62-78V58z"/><path d="M38 70h124M38 112h124M100 20v200M62 112l38 60 38-60"/><path d="M70 88q14-10 28 0M102 88q14-10 28 0"/><path d="M86 168q14 8 28 0"/></g><g class="dot"><circle cx="76" cy="96" r="5"/><circle cx="124" cy="96" r="5"/><circle cx="100" cy="132" r="5"/><circle cx="100" cy="186" r="5"/></g><g stroke="#ffd400" stroke-width="6" fill="none"><path d="M10 40V10h30M190 40V10h-30M10 200v30h30M190 200v30h-30"/></g><rect class="scan" x="20" y="30" width="160" height="5" rx="2" fill="#26d0ce"/></symbol>
+</svg>
+
+<div id="bar"></div>
+<main id="stage">
+
+<%# 1 Title %>
+<section class="slide c" data-t="zoom">
+  <svg class="face ico st pop" style="width:11em;height:13em;--i:0"><use href="#face"/></svg>
+  <h1 class="st" style="--i:1">Facial Recognition</h1>
+  <p class="sub st" style="--i:2">By Ashwin, Kevin, Izyan and Alvin</p>
+</section>
+
+<%# 2 Begin %>
+<section class="slide c" data-t="flip">
+  <div class="row"><img class="ph l st l" style="--i:0;background:none;box-shadow:none" src="/img/lettuce.png" alt="Lettuce-headed presenter"><h1 class="st r" style="--i:1">- Begin!</h1></div>
+</section>
+
+<%# 3 TOC %>
+<section class="slide c" data-t="rise">
+  <h2 class="st" style="--i:0">Table of contents</h2>
+  <div class="grid g2" style="gap:1.6em 3em;text-align:left">
+    <div class="row st l" style="--i:1"><div class="ring">01</div><h3 style="color:#fff">What is facial recognition</h3></div>
+    <div class="row st r" style="--i:2"><div class="ring">02</div><h3 style="color:#fff">Applications</h3></div>
+    <div class="row st l" style="--i:3"><div class="ring">03</div><h3 style="color:#fff">Accuracy and bias</h3></div>
+    <div class="row st r" style="--i:4"><div class="ring">04</div><h3 style="color:#fff">Privacy and ethics</h3></div>
+  </div>
+</section>
+
+<%# 4 Section: How it works %>
+<section class="slide" data-t="wipe">
+  <div class="row"><div class="ring st pop" style="--i:0;width:3.2em;height:3.2em;font-size:3.6em">01</div>
+  <svg class="ico st" style="--i:1;width:9em;height:10em"><use href="#shield"/></svg>
+  <h1 class="st l" style="--i:2">How it works</h1></div>
+</section>
+
+<%# 5 What is %>
+<section class="slide" data-t="slide">
+  <div class="row" style="justify-content:space-between">
+    <div style="max-width:30em"><h2 class="st" style="--i:0">What is facial recognition?</h2><p class="st" style="--i:1;margin-top:1em">Facial recognition is a <b class="gold">biometric technology</b> that uses artificial intelligence (AI) and computer vision to identify or verify a person using their face.</p></div>
+    <svg class="face st pop" style="--i:2;width:13em;height:15.6em"><use href="#face"/></svg>
+  </div>
+</section>
+
+<%# 6 Uses %>
+<section class="slide c" data-t="zoom">
+  <h2 class="st" style="--i:0">Where you meet it</h2>
+  <p class="st sub" style="--i:1">Facial recognition is commonly used in</p>
+  <div style="display:flex;flex-wrap:wrap;gap:1em 1.2em;justify-content:center;max-width:46em">
+    <span class="pill st pop" style="--i:2">Smartphones</span><span class="pill st pop" style="--i:3">Airports</span><span class="pill st pop" style="--i:4">Banks</span><span class="pill st pop" style="--i:5">Security cameras</span><span class="pill st pop" style="--i:6">Surveillance systems</span>
+  </div>
+</section>
+
+<%# 7 Four stages (lab docked) %>
+<section class="slide" data-t="blur" data-lab="both">
+  <h2 class="st" style="--i:0">4 stages of face recognition</h2>
+  <p class="sub st" style="--i:1">Click a stage and watch it run in the lab →</p>
+  <div class="grid g2">
+    <div class="card step st" style="--i:2" data-step="1"><h3>1 Detection</h3><p>Find where the face is. Box around it, no identity.</p></div>
+    <div class="card step st" style="--i:3" data-step="2"><h3>2 Alignment</h3><p>Landmarks: eyes, nose, mouth. Straighten tilt and angle.</p></div>
+    <div class="card step st" style="--i:4" data-step="3"><h3>3 Embedding</h3><p>Face becomes a vector of numbers. Same person = similar vectors.</p></div>
+    <div class="card step st" style="--i:5" data-step="4"><h3>4 Matching</h3><p>Compare to stored embeddings. A threshold decides the match.</p></div>
+  </div>
+</section>
+
+<%# 8 Haar (lab docked) %>
+<section class="slide" data-t="slide" data-lab="haar">
+  <h2 class="st" style="--i:0">Haar cascades: 7 steps</h2>
+  <ol class="haar st" style="--i:1;max-width:36em">
+    <li data-h="1"><b class="gold">Camera feed:</b> frame copied to hidden canvas</li>
+    <li data-h="2"><b class="gold">Greyscale:</b> brightness only, ⅓ of the data</li>
+    <li data-h="3"><b class="gold">Equalize:</b> stretch to full 0–255 range</li>
+    <li data-h="4"><b class="gold">Integral image:</b> any rectangle sum in 4 lookups</li>
+    <li data-h="5"><b class="gold">Haar features:</b> light/dark rectangle patterns</li>
+    <li data-h="6"><b class="gold">Sliding window:</b> scan, shrink image, repeat</li>
+    <li data-h="7"><b class="gold">Cascade:</b> early stages reject non-faces fast</li>
+  </ol>
+  <p class="st sub" style="--i:2">Best on frontal, well-lit faces</p>
+</section>
+
+<%# 9 Verification vs Identification (lab docked) %>
+<section class="slide" data-t="rise" data-lab="both">
+  <h2 class="st" style="--i:0">Verification vs. identification</h2>
+  <div class="grid g2">
+    <div class="card st l" style="--i:1"><h3>Verification (1:1)</h3><p>“Is this who they claim to be?”</p><p>One stored template</p><p>Phone unlock, banking, airport gates</p>
+      <div class="row" style="margin-top:.8em;gap:.8em"><img class="ph s" src="/img/portrait.jpg" alt=""><span class="num">=</span><img class="ph s" src="/img/pixel.jpg" alt=""><span class="num gold">?</span></div></div>
+    <div class="card st r" style="--i:2"><h3>Identification (1:N)</h3><p>“Who is this person?”</p><p>Searches a whole database. Ranked list of possible matches.</p><p>Missing persons, investigations</p>
+      <div class="row" style="margin-top:.8em;gap:.5em"><img class="ph s" src="/img/portrait.jpg" alt=""><span class="num">→</span><img class="ph s" style="width:4.5em;height:4.5em" src="/img/lemon.jpg" alt=""><img class="ph s" style="width:4.5em;height:4.5em;outline:3px solid var(--gold)" src="/img/aged.jpg" alt=""><img class="ph s" style="width:4.5em;height:4.5em" src="/img/lake.jpg" alt=""></div></div>
+  </div>
+</section>
+
+<%# 10 Data collection %>
+<section class="slide" data-t="wipe">
+  <h2 class="st" style="--i:0">Data collection methods</h2>
+  <ul class="b">
+    <li class="st" style="--i:1"><b>Web scraping:</b> MegaFace, MS-Celeb-1M; consent issues</li>
+    <li class="st" style="--i:2"><b>Consent-based:</b> clean data, smaller sets</li>
+    <li class="st" style="--i:3"><b>Surveillance footage:</b> no consent, heavily regulated</li>
+    <li class="st" style="--i:4"><b>Government databases:</b> passports, licences, restricted</li>
+    <li class="st" style="--i:5"><b>User enrolment:</b> often stored on-device</li>
+    <li class="st" style="--i:6"><b>Synthetic faces:</b> GANs; can inherit bias</li>
+  </ul>
+  <p class="sub st" style="--i:7">Less diverse data = higher error rates for some groups</p>
+</section>
+
+<%# 11 Privacy & ethics summary %>
+<section class="slide" data-t="blur">
+  <h2 class="st" style="--i:0">Privacy and ethics</h2>
+  <ul class="b">
+    <li class="st l" style="--i:1">A face can’t be reset like a password</li>
+    <li class="st l" style="--i:2">Often collected without consent</li>
+    <li class="st l" style="--i:3">Mass surveillance, less public anonymity</li>
+    <li class="st l" style="--i:4">Laws: GDPR (EU), PIPEDA (Canada)</li>
+    <li class="st l" style="--i:5">Stored biometrics = data breach risk</li>
+    <li class="st l" style="--i:6">Bias can cause wrongful arrests</li>
+    <li class="st l" style="--i:7">Keep a human check on matches</li>
+  </ul>
+</section>
+
+<%# 12 Section: Applications %>
+<section class="slide c" data-t="zoom">
+  <svg class="ico st" style="--i:0;width:8em;height:9em"><use href="#shield"/></svg>
+  <h1 class="st" style="--i:1">Applications</h1>
+</section>
+
+<%# 13 Phone %>
+<section class="slide" data-t="slide">
+  <div class="row" style="justify-content:space-around">
+    <div><h2 class="st" style="--i:0">Phone unlocking and device security</h2>
+      <ul class="b" style="margin-top:1em;max-width:28em"><li class="st l" style="--i:1">Unlock a phone or device without a PIN or password</li><li class="st l" style="--i:2">Easy and quick online payments</li><li class="st l" style="--i:3">Protecting important apps from attack</li><li class="st l" style="--i:4">Multi-factor authentication adds an extra layer of security</li></ul></div>
+    <div class="phone st pop" style="--i:2"><div class="scanring"></div><div class="ok">✓</div></div>
+  </div>
+</section>
+
+<%# 14 Airports %>
+<section class="slide" data-t="rise">
+  <svg class="plane" viewBox="0 0 120 50"><path d="M4 30 70 18 116 22 100 30 60 34z" fill="#fff"/><path d="M4 30 0 12 18 22z" fill="#3a5bb0"/><path d="M60 22 40 4h12l30 14z" fill="#dfe6ff"/></svg>
+  <h2 class="st" style="--i:0">Airports and border security</h2>
+  <ul class="b">
+    <li class="st" style="--i:1">Used at immigration and border control to quickly compare with ID, sometimes removing the need for manual inspection</li>
+    <li class="st" style="--i:2">Reduces errors when checking passports and IDs, mainly human error</li>
+    <li class="st" style="--i:3">Speeds up entry, boarding, security check-ins and passenger check-ins</li>
+  </ul>
+</section>
+
+<%# 15 Law enforcement %>
+<section class="slide" data-t="blur">
+  <div class="beam"></div>
+  <svg style="position:absolute;right:3%;top:3%;width:8em;height:5em" class="st" viewBox="0 0 100 60"><use href="#cctv"/></svg>
+  <h2 class="st" style="--i:0;max-width:14em">Law enforcement and investigations</h2>
+  <ul class="b" style="max-width:34em">
+    <li class="st" style="--i:1">Provides additional evidence for investigations</li>
+    <li class="st" style="--i:2">Helps locate missing children, elderly individuals and vulnerable persons</li>
+    <li class="st" style="--i:3">Can track criminals, resulting in quicker arrests</li>
+  </ul>
+</section>
+
+<%# 16 Section: Accuracy %>
+<section class="slide" data-t="wipe">
+  <div class="row"><svg class="ico st" style="--i:0;width:8em;height:9em"><use href="#shield"/></svg><h1 class="st l" style="--i:1">Accuracy and bias</h1></div>
+</section>
+
+<%# 17 Measuring accuracy + threshold simulator %>
+<section class="slide" data-t="slide">
+  <h2 class="st" style="--i:0">Measuring accuracy and the threshold</h2>
+  <p class="st" style="--i:1">About <b class="gold"><span data-count data-to="99.7" data-dec="1">99.7</span>%</b> accurate in ideal lab tests, which hides big gaps in the real world.</p>
+  <div class="grid g2" style="max-width:50em">
+    <div class="card st" style="--i:2"><h3>False positive</h3><p>The system mixes up two different people.</p><p class="num red" id="fp">–</p></div>
+    <div class="card st" style="--i:3"><h3>False negative</h3><p>The system fails to recognize the same person, locking out a legitimate user.</p><p class="num gold" id="fn">–</p></div>
+  </div>
+  <div class="sim st" style="--i:4">
+    <svg id="curves" viewBox="0 0 400 110"></svg>
+    <input id="thr" type="range" min="10" max="95" value="60" aria-label="Match threshold">
+    <p style="font-size:1em">Drag the threshold: stricter settings cut false matches but lock more people out.</p>
+  </div>
+</section>
+
+<%# 18 Bias %>
+<section class="slide" data-t="blur">
+  <h2 class="st" style="--i:0">Demographic bias and key studies</h2>
+  <ul class="b" style="max-width:56em">
+    <li class="st" style="--i:1">Algorithmic bias happens when AI performs better for certain groups because its training data is mostly biased</li>
+    <li class="st" style="--i:2">A 2018 study found error rates below <b class="gold">1%</b> for lighter-skinned men, compared to <b class="red">34.7%</b> for darker-skinned women</li>
+    <li class="st" style="--i:3">Evaluations of over 180 algorithms found false positives <b class="red">10 to 100 times</b> higher for Asian and African American faces than for Caucasian faces</li>
+  </ul>
+  <div class="st" style="--i:4;max-width:34em">
+    <div class="row" style="gap:.8em"><span class="lbl">White</span><div class="bar" style="--w:33%"></div></div>
+    <div class="row" style="gap:.8em;margin-top:.3em"><span class="lbl">Black</span><div class="bar" style="--w:100%"></div></div>
+    <div class="row" style="gap:.8em;margin-top:.3em"><span class="lbl">Asian</span><div class="bar" style="--w:66%"></div></div>
+    <div class="row" style="gap:.8em;margin-top:.3em"><span class="lbl">Latino</span><div class="bar" style="--w:53%"></div></div>
+    <p style="font-size:.85em;opacity:.7">Error rate by group, as shown in the original slide (illustrative).</p>
+  </div>
+</section>
+
+<%# 19 Environmental factors %>
+<section class="slide" data-t="slide">
+  <h2 class="st" style="--i:0">Environmental and appearance factors</h2>
+  <div class="grid g2" style="gap:1em 2.5em">
+    <div class="row st l" style="--i:1;gap:1em"><div class="row" style="gap:.4em"><img class="ph s" src="/img/portrait.jpg" alt=""><img class="ph s" src="/img/pixel.jpg" alt=""></div><p><b class="gold">Lighting and image quality:</b> dim rooms, harsh shadows and grainy cameras can obscure features on darker skin tones</p></div>
+    <div class="row st r" style="--i:2;gap:1em"><div class="row" style="gap:.4em"><img class="ph s" src="/img/portrait.jpg" alt=""><img class="ph s" src="/img/toronto.jpg" alt=""></div><p><b class="gold">Camera angles:</b> looking away or being captured from the side instead of straight on</p></div>
+    <div class="row st l" style="--i:3;gap:1em"><div style="position:relative"><img class="ph s" src="/img/portrait.jpg" alt=""><div class="mask"></div></div><p><b class="gold">Masks and blocks:</b> glasses, hats or masks hide key parts the software needs to map a face</p></div>
+    <div class="row st r" style="--i:4;gap:1em"><div class="row" style="gap:.4em"><img class="ph s" src="/img/portrait.jpg" alt=""><img class="ph s" src="/img/aged.jpg" alt=""></div><p><b class="gold">Aging and appearance changes:</b> growing up, weight shifts or new facial hair make faces harder to match</p></div>
+  </div>
+</section>
+
+<%# 20 Real-world impact %>
+<section class="slide" data-t="rise">
+  <h2 class="st" style="--i:0">Real-world impact and solutions</h2>
+  <div class="row" style="align-items:flex-start;gap:2.5em">
+    <ul class="b" style="flex:1">
+      <li class="st" style="--i:1">In 2020, Robert Williams, a Black man in Detroit, became the first known person in the U.S. wrongfully arrested after facial recognition matched him to blurry shoplifting footage</li>
+      <li class="st" style="--i:2">Biased error rates cause unequal barriers in daily life, locking people with darker skin tones, women and older adults out of banking apps, exams and airport gates</li>
+      <li class="st" style="--i:3"><b>Fix:</b> train on more diverse datasets and test regularly with independent benchmarks</li>
+      <li class="st" style="--i:4"><b>Fix:</b> set stricter match thresholds and require a human to verify matches before acting</li>
+    </ul>
+    <img class="ph st pop" style="--i:2;width:13em;height:15em" src="/img/williams.jpg" alt="Robert Williams">
+  </div>
+</section>
+
+<%# 21 Section: Privacy %>
+<section class="slide" data-t="flip">
+  <div class="row"><svg class="ico st" style="--i:0;width:9em;height:10em"><use href="#lock"/></svg><h1 class="st l" style="--i:1">Privacy and ethics</h1></div>
+</section>
+
+<%# 22 Consent / mass surveillance %>
+<section class="slide" data-t="blur">
+  <h2 class="st" style="--i:0">Consent</h2>
+  <div class="grid g2" style="align-items:center;gap:2em">
+    <div><p class="sub st" style="--i:1">Millions of people scanned in</p>
+      <div style="display:flex;flex-wrap:wrap;gap:.7em;margin-top:.8em"><span class="chip st pop" style="--i:2">Airports</span><span class="chip st pop" style="--i:3">Shopping centers</span><span class="chip st pop" style="--i:4">Public transit</span><span class="chip st pop" style="--i:5">Stadiums</span></div></div>
+    <div class="st r" style="--i:3"><h1 class="red" style="font-size:3.4em">Mass surveillance</h1><p style="margin-top:.5em">The indiscriminate monitoring of a large population, <u><b>often without the individual’s knowledge</b></u>.</p></div>
+  </div>
+  <div class="row st" style="--i:6;gap:1.5em"><svg style="width:6em;height:4em" viewBox="0 0 100 60"><use href="#cctv"/></svg><svg style="width:6em;height:4em" viewBox="0 0 100 60"><use href="#cctv"/></svg></div>
+</section>
+
+<%# 23 What gets tracked %>
+<section class="slide c" data-t="zoom">
+  <h2 class="st" style="--i:0">Consent: what gets tracked</h2>
+  <div class="grid g2" style="gap:1em 1.4em;max-width:44em">
+    <div class="card st" style="--i:1"><h3>Where you go</h3><p>Routes and locations</p></div>
+    <div class="card st" style="--i:2"><h3>When you’re there</h3><p>Dates and times</p></div>
+    <div class="card st" style="--i:3"><h3>Who you’re with</h3><p>Social networks and associations</p></div>
+    <div class="card st" style="--i:4"><h3>How you feel</h3><p>Expressions and emotions</p></div>
+  </div>
+</section>
+
+<%# 24 Storage and security %>
+<section class="slide" data-t="slide">
+  <h2 class="st" style="--i:0">Storage and security: biometric data</h2>
+  <div class="row" style="gap:2.5em">
+    <svg class="face st pop" style="--i:1;width:11em;height:13em"><use href="#face"/></svg>
+    <ul class="b" style="flex:1">
+      <li class="st" style="--i:2">Depth of eye sockets, height of cheekbones</li>
+      <li class="st" style="--i:3">Distances between eyes, nose and mouth</li>
+      <li class="st" style="--i:4"><b class="red">Not easily changed</b></li>
+      <li class="st" style="--i:5"><b class="red">Life-long privacy risks</b></li>
+    </ul>
+  </div>
+</section>
+
+<%# 25 Breaches overview %>
+<section class="slide c" data-t="wipe">
+  <h2 class="st" style="--i:0">Confirmed data breaches</h2>
+  <div class="row" style="gap:3em">
+    <div class="ring st pop" style="--i:1;width:9em;height:9em;font-size:1.6em;text-align:center">Face Stealer</div>
+    <div class="ring st pop" style="--i:2;width:9em;height:9em;font-size:1.6em;text-align:center;color:#7be25a">Kik scandal</div>
+  </div>
+</section>
+
+<%# 26 Face Stealer %>
+<section class="slide c" data-t="blur">
+  <h2 class="st" style="--i:0">Face Stealer</h2>
+  <div class="grid g3" style="gap:2em">
+    <div class="st" style="--i:1"><p>Stole more than</p><p class="num red">$<span data-count data-to="400">400</span> million</p></div>
+    <div class="st" style="--i:2"><p>Amassed over</p><p class="num red"><span data-count data-to="900">900</span> webcam recordings</p></div>
+    <div class="st" style="--i:3"><p>All in</p><p class="num red"><span data-count data-to="18">18</span> months</p></div>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:.6em;justify-content:center;max-width:44em;margin-top:.6em">
+    <span class="chip st pop" style="--i:4">1 Contact</span><span class="chip st pop" style="--i:5">2 Meeting</span><span class="chip st pop" style="--i:6">3 Malfunction</span><span class="chip st pop" style="--i:7">4 Malware</span><span class="chip st pop" style="--i:8">5 Compromise</span><span class="chip st pop" style="--i:9">6 Rinse and repeat</span>
+  </div>
+</section>
+
+<%# 27 Kik %>
+<section class="slide c" data-t="rise">
+  <h2 class="st" style="--i:0">Kik scandal</h2>
+  <p class="st" style="--i:1">Leaked over</p><p class="big red st" style="--i:2"><span data-count data-to="150">150</span> million</p><p class="st" style="--i:3">profile pictures</p>
+  <p class="sub st" style="--i:4;max-width:34em">Many photos of people under 18, including child sexual abuse material (CSAM)</p>
+</section>
+
+<%# 28 Thank you %>
+<section class="slide c" data-t="zoom">
+  <h1 class="st" style="--i:0">Thank you!</h1>
+  <div class="collage">
+    <img class="st pop" style="--i:1" src="/img/lemon.jpg" alt=""><img class="st pop" style="--i:2" src="/img/headphones.jpg" alt=""><img class="st pop" style="--i:3" src="/img/bulb.jpg" alt=""><img class="st pop" style="--i:4" src="/img/lake.jpg" alt=""><img class="st pop" style="--i:5" src="/img/crowd.jpg" alt="">
+    <img class="st pop" style="--i:6" src="/img/pixel.jpg" alt=""><img class="st pop" style="--i:7;object-fit:contain" src="/img/lettuce.png" alt=""><img class="st pop" style="--i:8" src="/img/aged.jpg" alt=""><img class="st pop" style="--i:9" src="/img/doubled.jpg" alt=""><img class="st pop" style="--i:10" src="/img/portrait.jpg" alt="">
+  </div>
+</section>
+
+</main>
+
+<aside id="lab" aria-label="Face lab">
+  <h4>Face lab</h4>
+  <div class="tools"><button data-mode="both" class="on">Haar vs MediaPipe</button><button data-mode="haar">Haar steps</button></div>
+  <div class="msg" id="labmsg">Pick a photo, then step through.</div>
+  <div class="steps" id="steps"></div>
+  <div class="cv"><figure><canvas id="cL" width="240" height="240"></canvas><figcaption id="capL"></figcaption></figure><figure><canvas id="cR" width="240" height="240"></canvas><figcaption id="capR"></figcaption></figure></div>
+  <h4 style="margin-top:10px">Photo A</h4><div class="strip" id="stripA"></div>
+  <h4>Photo B (for matching)</h4><div class="strip" id="stripB"></div>
+  <div class="tools"><button id="cam">Use camera for A</button><button id="snap" style="display:none">Freeze frame as A</button><button id="hlive" style="display:none">Haar live: off</button></div>
+  <video id="vid" playsinline muted style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none"></video>
+  <h4>Match threshold: <span id="thv">75</span></h4><input id="lthr" type="range" min="30" max="98" value="75" style="width:100%;accent-color:#26d0ce">
+  <p style="font-size:11px;opacity:.7;margin-top:8px">Teaching demo. Matching compares face-shape measurements from MediaPipe landmarks, not a production recognizer. Photos stay in your browser.</p>
+</aside>
+
+<div class="hud">
+  <button id="prev" aria-label="Previous slide">←</button><button id="next" aria-label="Next slide">→</button>
+  <button id="labtab">Lab</button><button id="music">Music: off</button><button id="full">Fullscreen</button>
+  <span id="count"></span>
+</div>
+<audio id="bgm" src="/audio/puppet.mp3" loop preload="none"></audio>
